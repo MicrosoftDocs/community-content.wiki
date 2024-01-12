@@ -1,8 +1,4 @@
-# Choose the correct content type
-
 We recommend starting your article from one of our standard content types, available in the repo under the *templates* folder. Standard content types help you to identify the correct format for the information you want to provide. When you match the intent of your audience with the requirements from your stakeholders, the right content type provides a good experience to our audience.
-
-## Content types
 
 | Content type | What is it | When to use it |
 |---------|---------|---------|
