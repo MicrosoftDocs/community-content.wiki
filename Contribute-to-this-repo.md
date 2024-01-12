@@ -48,10 +48,10 @@ For more information see the [Code of Conduct FAQ](https://opensource.microsoft.
     1. Navigate to your fork of this repository. (It will most likely be in the format of https://github.com/<YOUR_GITHUB_ACCOUNT>/community-content).
     1. Select **Pull requests**.
     1. Select **New pull request**.
-       ![pull request tab](media-wiki/contribution/pull-request-tab.png)
+       ![pull request tab](https://github.com/MicrosoftDocs/community-content/blob/main/media-wiki/contribution/pull-request-tab.png)
     1. Ensure that the base repository is **MicrosoftDocs/community-content** and the **base** drop-down menu is **main**.
     1. Ensure that the head repository is your fork (**<YOUR_GITHUB_ACCOUNT>/community-content**) and the **base** drop-down menu is the branch with your proposed content.
-       ![pr-request](media-wiki/contribution/pull-request-request.png)
+       ![pr-request](https://github.com/MicrosoftDocs/community-content/blob/main/media-wiki/contribution/pull-request-request.png)
     1. Select **Compare & pull request**.
     1. Give your PR a descriptive title and a description of what your content represents (for example, "new Azure Defender article with images").
     1. If you want to see what the article will look like, switch to the **Preview** view.
