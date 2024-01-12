@@ -1,5 +1,7 @@
 We recommend starting your article from one of our standard content types, available in the repo under the *templates* folder. Standard content types help you to identify the correct format for the information you want to provide. When you match the intent of your audience with the requirements from your stakeholders, the right content type provides a good experience to our audience.
 
+Below are the available content types. You can find templates for each in the *templates* folder within this repo.
+
 | Content type | What is it | When to use it |
 |---------|---------|---------|
 | Overview | An article explaining the service from a technical point of view.<br><br>And/or an article comparing features across related services/projects. | For new customers. To explain the service, technology, or functionality from a technical point of view. It isn't intended to define benefits or value prop; that would be in marketing content. |
