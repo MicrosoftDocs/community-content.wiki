@@ -31,7 +31,7 @@ For more information see the [Code of Conduct FAQ](https://opensource.microsoft.
 1. Clone the repository to have it locally available:
     * Select **Code**.
     * Copy the URL (it is `https://github.com/<YOUR_GITHUB_ACCOUNT>/community-content.git`).
-      ![clone repo](media-wiki/contribution/clone-url.png)
+      ![clone repo](https://github.com/MicrosoftDocs/community-content/blob/main/media-wiki/contribution/clone-url.png)
     * Open the terminal in VS Code.
     * Navigate to a directory where you want to clone the repository.
     * Type `git clone <COPIED URL HERE>`.
