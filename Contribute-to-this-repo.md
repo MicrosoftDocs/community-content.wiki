@@ -63,6 +63,7 @@ For more information see the [Code of Conduct FAQ](https://opensource.microsoft.
 * **Article files ending in .md** belong in the [content](https://github.com/MicrosoftDocs/community-content/tree/main/community-content/content) folder.
 * **Image files, such as .png or .jpg** belong in the [content/media](https://github.com/MicrosoftDocs/community-content/tree/main/community-content/content/media) folder, in a sub-folder where the images are used. For example, if your article is named **my-article.md**, you would create a folder within the media folder called **my-article**, and all your images would be stored in the **media/my-article** folder.
 * Make sure to add your article as an entry to the top of the [TOC.yml](https://github.com/MicrosoftDocs/community-content/blob/main/community-content/content/TOC.yml) file, following the Markdown syntax of all the previous entries.
+* Do not add or edit content in any other folders or files. Some folders and files in this repo belong to other projects or are configuration files, edits to which could break things!
 
 ## Microsoft Learn contributor guide
 
