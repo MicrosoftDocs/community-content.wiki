@@ -1,4 +1,6 @@
-We recommend starting your article from one of our standard content types, available in the repo [under the *templates* folder](https://github.com/MicrosoftDocs/community-content/tree/main/community-content/templates). Standard content types help you to identify the correct format for the information you want to provide. When you match the intent of your audience with the requirements from your stakeholders, the right content type provides a good experience to our audience.
+We recommend starting your article from one of our standard content types, available in the repo [under the *templates* folder](https://github.com/MicrosoftDocs/community-content/tree/main/community-content/templates). 
+
+Standard content types help you to identify the correct format for the information you want to provide. When you match the intent of your audience with the requirements from your stakeholders, the right content type provides a good experience to our audience.
 
 Below are the available content types.
 
